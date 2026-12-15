@@ -1,7 +1,8 @@
 {
-  "name": "club-reino-ajedrez",
-  "private": true,
+  "name": "@chess-school/web",
   "version": "0.0.0",
+  "private": true,
+  "description": "Club Reino Ajedrez — web (React + Vite)",
   "type": "module",
   "scripts": {
     "start": "vite",
@@ -11,7 +12,8 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.app.json --noEmit"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",

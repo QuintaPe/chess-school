@@ -1,12 +1,14 @@
 {
-  "name": "backend",
+  "name": "@chess-school/api",
   "version": "1.0.0",
-  "description": "Club Reino Ajedrez Backend",
+  "private": true,
+  "description": "Club Reino Ajedrez — API (Express + Turso + Socket.IO)",
   "main": "dist/index.js",
   "scripts": {
     "dev": "node --watch --env-file=.env -r ts-node/register src/index.ts",
     "build": "tsc",
-    "start": "node --env-file=.env dist/index.js"
+    "start": "node --env-file=.env dist/index.js",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@libsql/client": "^0.17.0",
