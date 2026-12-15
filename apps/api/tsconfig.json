@@ -12,7 +12,13 @@
     "include": [
         "src/**/*"
     ],
+    // Borradores sin terminar que index.ts todavía no monta (logros y
+    // ajustes de Discord): les faltan el controlador de logros y funciones
+    // del modelo. Se sacan del build hasta completarlos.
     "exclude": [
-        "node_modules"
+        "node_modules",
+        "src/routes/achievements.routes.ts",
+        "src/routes/discords.routes.ts",
+        "src/controllers/discords.controller.ts"
     ]
 }
