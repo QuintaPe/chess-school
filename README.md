@@ -135,7 +135,7 @@ npm run dev
 | Qué | Dónde | Cómo |
 |-----|-------|------|
 | ♟️ Web | [chess.alejandroquintana.dev](https://chess.alejandroquintana.dev) | Vercel, Root Directory `apps/web`, en cada push a `main` |
-| 🔌 API | `chess-api.alejandroquintana.dev` | VPS con PM2 detrás de nginx; `deploy-api.yml` al cambiar `apps/api/**` |
+| 🔌 API | [api.chess.alejandroquintana.dev](https://api.chess.alejandroquintana.dev/api-docs) | VPS con PM2 detrás de nginx; `deploy-api.yml` al cambiar `apps/api/**` |
 
 La **CI** (`.github/workflows/ci.yml`) comprueba **solo las apps que cambian**; el job `ci-ok` es el que se marca como obligatorio.
 
